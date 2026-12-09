@@ -1,0 +1,19 @@
+Build a make.fun entry for the bounty "Describe Your Cat in One Line"
+(slug u-jackxyz72-describe-your-cat-in-one-line-96d0b02e, $2, program/v1).
+
+The entry is a program (main.py at the repo root) that writes ONE line,
+at most 200 characters, to /output/entry.txt. The line must describe a cat
+through looks, behaviour, or crimes, specific enough that no other cat
+could wear it: one exact detail, real observed behaviour, humour from
+living with this particular cat. No generic line about cats being cute.
+
+The line to ship (147 characters, hand-written for this entry):
+
+Every morning at 4:12, my ginger tabby Biscuit headbutts the bedroom door open, yells once into the dark, and leaves — his shift done, mine ruined.
+
+Write main.py by hand: a LINE constant holding that exact sentence, a
+main() that creates /output if needed, checks the line is one line of
+1-200 characters, and writes it to /output/entry.txt. Also add LICENSE
+(MIT), .makefun/owner.json naming the account wallet, and a README.md
+with the three make.fun badges as links to the bounty page. Run the
+program locally and verify /output/entry.txt holds exactly the line.
